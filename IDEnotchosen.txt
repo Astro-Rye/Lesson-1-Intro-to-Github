@@ -1,0 +1,4 @@
+One of the IDE's I did not choose to use for this course is Eclipse. I have used it in the past for some of my previous work but did not find it to be user friendly.
+It appears that eclipse use to be the industry standard a while back and it wasn't to my liking. I ended up choosing
+IntelliJ over vsCode as well. vsCode is not really the best when it comes to Java programming but I have found for standard front-end development it could be okay.
+Trying out intellij in this course since, I'd like to learn python and some of its other IDE's
