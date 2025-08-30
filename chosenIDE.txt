@@ -1,0 +1,9 @@
+this may be a duplicate response because I addressed this in the previous
+".txt" file in the 'AlternateIDE' branch. But the reason I am using 
+IntelliJ, is my preference right now because for java programming
+it is more user friendly. There is a lot of resources and tools for beginers
+and it 'flows' for me a lot easier than some of the other IDE's i've worked with in the past. 
+For java programming, I used Eclipse for school and then for self teaching I would use
+vsCode. The thing with vsCode although it is an industry standard and widely adopted. 
+For java, c etc. it requires a lot of extensions which can make the workflow 
+a bit different than what you would experience in intelliJ.
