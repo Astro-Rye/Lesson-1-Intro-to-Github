@@ -1,0 +1,8 @@
+Question: " write 1-4 paragraphs about how you might use GitHub and/or GitHub Pages"
+to create a portfolio for your future job searches"
+
+Answer: 
+Well from what I have seen others do, and from some examples that I have seen online. 
+A well crafted GitHub account/profile should theoritcally be all you need to show employeers
+the project you worked on. The code behind the project, and a published link provided by GitHub Pages
+on what the final project would look like. 
